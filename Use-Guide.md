@@ -12,11 +12,11 @@ Date noReallyThisIsTheTrueDateAndTime = TrueTime.now();
 If your device connected to internet 
 TrueTimeRx.now(); // return a Date object with the "true" time.
 
-If your device offline mode. initialize with offline and cache.
+If your device offline mode. add initialize with offline and cache.
 `.withOffline(true)`
 `.withSharedPreferencesCache(this)`
 
-val dateOff = TrueTime.Offline()   // return a Date object with the "true" time fixed with system date.
-val dateUp = TrueTime.OfflineUp()   // return a Date object with the "true" time fixed without system date.
+*  `val dateOff = TrueTime.Offline()`   // return a Date object with the "true" time fixed with system date.
+* `val dateUp = TrueTime.OfflineUp()`   // return a Date object with the "true" time fixed without system date.
 
 
